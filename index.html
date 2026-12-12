@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Nehu Ma'am ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+ min-height:100vh;
+ overflow-x:hidden;
+ font-family:'Poppins',sans-serif;
+ color:white;
+ background:linear-gradient(-45deg,#160d2d,#572747,#26183d,#792e57);
+ background-size:400% 400%;
+ animation:bg 12s ease infinite;
+}
+
+@keyframes bg{
+ 0%{background-position:0% 50%}
+ 50%{background-position:100% 50%}
+ 100%{background-position:0% 50%}
+}
+
+#stars{
+ position:fixed;inset:0;pointer-events:none;
+ background-image:radial-gradient(white 1px,transparent 1px);
+ background-size:45px 45px;
+ opacity:.35;
+ animation:starMove 25s linear infinite;
+}
+@keyframes starMove{to{background-position:200px 200px}}
+
+.particle{
+ position:fixed;pointer-events:none;
+ animation:fall linear forwards;z-index:5;
+}
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(700deg);opacity:0}
+}
+
+.glow{
+ position:fixed;width:300px;height:300px;
+ border-radius:50%;filter:blur(100px);
+ background:#ff70b7;opacity:.25;
+ pointer-events:none;
+}
+.g1{top:5%;left:-130px}
+.g2{right:-120px;bottom:0;background:#a68aff}
+
+.container{
+ min-height:100vh;
+ display:flex;justify-content:center;
+ align-items:center;padding:30px 15px;
+ position:relative;z-index:2;
+}
+
+.card{
+ width:100%;max-width:680px;
+ padding:45px 30px;
+ text-align:center;
+ background:rgba(255,255,255,.09);
+ border:1px solid rgba(255,255,255,.25);
+ border-radius:30px;
+ backdrop-filter:blur(16px);
+ box-shadow:0 20px 80px #0006;
+ animation:entrance 1.5s ease;
+}
+
+@keyframes entrance{
+ from{opacity:0;transform:translateY(60px) scale(.9)}
+ to{opacity:1;transform:translateY(0) scale(1)}
+}
+
+.top{
+ letter-spacing:5px;font-size:11px;color:#ffd4e5;
+}
+
+h1{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(55px,11vw,90px);
+ margin:20px 0;
+ line-height:1.15;
+ color:#ffe0ed;
+ text-shadow:0 0 25px #ff91c4;
+}
+
+h1 span{color:#ffdc9d}
+
+.heart{
+ font-size:48px;
+ display:inline-block;
+ animation:beat 1.3s infinite;
+}
+@keyframes beat{
+ 0%,100%{transform:scale(1)}
+ 50%{transform:scale(1.3)}
+}
+
+.intro{
+ line-height:1.9;color:#fce9f2;
+ max-width:480px;margin:auto;
+ font-size:15px;
+}
+
+.btn{
+ border:0;padding:15px 28px;
+ border-radius:50px;
+ background:linear-gradient(120deg,#ffe0ad,#f48fba);
+ color:#44213d;font-weight:700;
+ font-size:15px;cursor:pointer;
+ margin-top:25px;
+ box-shadow:0 0 25px #ff9acb66;
+ transition:.4s;
+}
+
+.btn:hover{transform:scale(1.08);box-shadow:0 0 35px #ff9acb}
+
+.envelope{
+ width:180px;height:115px;
+ margin:35px auto 10px;
+ position:relative;
+ background:#f5c4d6;
+ border-radius:8px;
+ box-shadow:0 10px 30px #0004;
+ cursor:pointer;
+}
+
+.envelope:before{
+ content:"";position:absolute;top:0;left:0;
+ border-left:90px solid transparent;
+ border-right:90px solid transparent;
+ border-top:70px solid #e89bb9;
+ transform-origin:top;
+ transition:transform 1s;z-index:2;
+}
+
+.envelope.open:before{
+ transform:rotateX(180deg);
+}
+
+.envelope:after{
+ content:"💌";position:absolute;
+ font-size:45px;top:35px;left:65px;
+}
+
+.hint{font-size:12px;color:#ffd9e8}
+
+.letter{
+ display:none;
+ margin-top:30px;
+ padding:28px;
+ border-radius:20px;
+ background:linear-gradient(135deg,#fff7f1,#ffe4ed);
+ color:#593c50;
+ text-align:left;
+ line-height:1.9;
+ animation:openLetter 1.2s ease;
+}
+
+.letter.show{display:block}
+
+@keyframes openLetter{
+ from{opacity:0;transform:translateY(50px) rotateX(-15deg)}
+ to{opacity:1;transform:translateY(0) rotateX(0)}
+}
+
+.letter h2{
+ font-family:'Great Vibes',cursive;
+ font-size:40px;color:#bb577e;
+ margin-bottom:15px;
+}
+
+.signature{
+ text-align:right;
+ font-family:'Great Vibes',cursive;
+ font-size:30px;color:#b94f79;
+ margin-top:20px;
+}
+
+.footer{
+ margin-top:30px;font-size:10px;
+ letter-spacing:3px;color:#ffd3e5;
+}
+
+.music{
+ position:fixed;right:18px;top:18px;
+ z-index:10;
+ border:1px solid #fff6;
+ background:#ffffff20;color:white;
+ padding:10px 15px;border-radius:30px;
+ cursor:pointer;
+}
+
+@media(max-width:480px){
+ .card{padding:35px 20px}
+ .letter{padding:20px;font-size:14px}
+ .intro{font-size:14px}
+}
+</style>
+</head>
+
+<body>
+    <audio id="bgMusic" loop>
+    <source src="nusic.mp3" type="audio/mpeg">
+</audio>
+
+<div id="stars"></div>
+<div class="glow g1"></div>
+<div class="glow g2"></div>
+
+<button class="music" onclick="musicToggle()">♫ Music</button>
+
+<div class="container">
+<div class="card">
+
+ <div class="top">A LITTLE SURPRISE FOR SOMEONE SPECIAL</div>
+
+ <div style="font-size:35px;margin-top:20px">🌸 ✨ 🌸</div>
+
+ <h1>For Nehu<br><span>Ma'am</span></h1>
+
+ <div class="heart">💗</div>
+
+ <p class="intro">
+  Sometimes, a small message can bring a beautiful smile.
+  This little surprise is just to make your day a little brighter. 😊
+ </p>
+
+ <button class="btn" onclick="openSurprise()">
+  Open Your Surprise 💌
+ </button>
+
+ <div class="envelope" id="envelope" onclick="openSurprise()"></div>
+ <div class="hint">Tap the envelope to open your letter ✨</div>
+
+ <div class="letter" id="letter">
+
+  <h2>Nehu Ma'am ❤️✨</h2>
+
+  Ek vaat kehvi hati tamne...<br><br>
+
+  Mane khabar che ke tamari pase tamaru kaam che,
+  tamari responsibilities che ane hu e badhu samju chu.
+  Kyarak hu tamne vaaramvaar message kari dau chu,
+  pan eno matlab tamne disturb karvano nathi.
+
+  <br><br>
+
+  Bas tamari sathe vaat karvi game che etle
+  message kari dau chu. 😊
+
+  <br><br>
+
+  Have thi tame jyare free hoy ane tamaru man hoy
+  tyare j reply karjo. Hu tamara time ni respect karu chu.
+
+  <br><br>
+
+  Bas tame hamesha khush raho, hasta raho ane tamari
+  life ma badhu saru thatu rahe.
+  Koi divas mara karane tamne irritation thayu hoy
+  to dil thi sorry. ❤️
+
+  <div class="signature">
+   Take Care Nehu Ma'am 🌷
+  </div>
+
+ </div>
+
+ <div class="footer">
+  MADE WITH CARE • KEEP SMILING ✨
+ </div>
+
+</div>
+</div>
+
+<script>
+let opened=false;
+
+function openSurprise(){
+
+ if(opened)return;
+ opened=true;
+ const music = document.getElementById("bgMusic");
+
+music.volume = 0.5;
+music.play();
+
+ document.getElementById("envelope").classList.add("open");
+
+ setTimeout(()=>{
+  document.getElementById("letter").classList.add("show");
+  document.getElementById("letter").scrollIntoView({
+   behavior:"smooth",block:"nearest"
+  });
+  celebrate();
+ },900);
+
+}
+
+function celebrate(){
+
+ const items=["💗","🌸","✨","🌷","💕","🦋","♡"];
+
+ for(let i=0;i<55;i++){
+
+  const el=document.createElement("div");
+  el.className="particle";
+  el.innerText=items[Math.floor(Math.random()*items.length)];
+
+  el.style.left=Math.random()*100+"vw";
+  el.style.top="-30px";
+  el.style.fontSize=(15+Math.random()*20)+"px";
+  el.style.animationDuration=(3+Math.random()*4)+"s";
+
+  document.body.appendChild(el);
+
+  setTimeout(()=>el.remove(),7000);
+ }
+}
+
+/* Floating hearts */
+setInterval(()=>{
+
+ const heart=document.createElement("div");
+ heart.className="particle";
+ heart.innerText="♡";
+ heart.style.left=Math.random()*100+"vw";
+ heart.style.top="100vh";
+ heart.style.fontSize="22px";
+ heart.style.animationDuration="7s";
+ heart.style.color="#ffc0dc";
+
+ document.body.appendChild(heart);
+ setTimeout(()=>heart.remove(),7000);
+
+},700);
+
+function musicToggle(){
+ alert("You can add your favourite royalty-free music here using an audio file.");
+}
+</script>
+
+</body>
+</html>
